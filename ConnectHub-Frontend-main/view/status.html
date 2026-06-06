@@ -1,0 +1,200 @@
+<!-- status.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectHub - User Profile</title>
+
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+    
+	<div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>ConnectHub</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="profile.html">Update Profile</a></li>
+                    <li><a href="#achievementList">Achievements</a></li>
+                    <li><a href="#">Coming Soon</a></li>
+                    <li><a href="#">Coming Soon</a></li>
+                    <li><a href="#" onclick="logout()">Logout</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+
+	 <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Profile Card -->
+            <section
+    		class="profile-card"
+   		 id="updateProfileSection"
+		>
+
+                <div class="profile-header">
+
+                    <img
+   			 id="profileImage"
+    			src=""
+    			alt="Profile Picture"
+   			 class="profile-image"
+		   >
+
+                    <div class="profile-info">
+
+                        <h1 id="userName"></h1>
+
+                        <p id="userPosition">
+                          </p>
+
+                        <p id="userDepartment">
+                            
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Status Update -->
+                <div class="status-section">
+
+                    <textarea
+                        id="statusInput"
+                        placeholder="Update your status..."
+                    ></textarea>
+
+                    <button onclick="updateStatus()">
+                        Post Status
+                    </button>
+
+                </div>
+
+                <div class="status-display">
+                    <h3>Current Status</h3>
+
+                    <p id="statusMessage">
+                        
+                    </p>
+                </div>
+
+                <!-- Interests -->
+                <div class="interests">
+
+                    <h3>Interests</h3>
+
+                    <div class="interest-tags">
+                        
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Achievements -->
+            <section class="achievement-section">
+
+                <div class="section-header">
+
+                    <h2>Achievements</h2>
+
+                    <button onclick="addAchievement()">
+                        Add Achievement
+                    </button>
+
+                </div>
+
+                <div id="achievementList">
+
+                </div>
+
+            </section>
+
+            <!-- Create Post -->
+
+            <section class="create-post-card">
+
+                <textarea
+                    id="postContent"
+                    placeholder="Share company updates, achievements, ideas..."
+                ></textarea>
+
+                <button onclick="createPost()">
+
+                    Create Post
+
+                </button>
+
+            </section>
+
+
+            <!-- Feed -->
+
+            <section class="feed-container">
+
+                <h2>Company Feed</h2>
+
+                <div id="postFeed">
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+    <!-- NOTIFICATIONS -->
+
+    <aside class="notification-panel">
+
+        <h3>Notifications</h3>
+
+        <div id="notificationList">
+
+            <div class="notification-item">
+
+                🎉 Today is Arun's Birthday
+
+            </div>
+
+            <div class="notification-item">
+
+                📢 HR announced new leave policy
+
+            </div>
+
+            <div class="notification-item">
+
+                📅 Team meeting at 4 PM
+
+            </div>
+
+            <div class="notification-item">
+
+                👍 Your achievement received 12 likes
+
+            </div>
+
+        </div>
+
+    </aside>
+
+       
+
+    </div>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/posts.js"></script>
+
+</body>
+</html>
